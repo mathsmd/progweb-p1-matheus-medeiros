@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clientes · Banco UEPB</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topo">
+    <img src="img/logo.svg" width="36" height="36" alt="">
+    <h1>Banco UEPB · Clientes</h1>
+    <div class="debug">store v0.3 | req: <span id="req">0</span> | env=dev | build 2026-11</div>
+  </header>
+
+  <main class="container">
+    <div class="row">
+      <div class="col-lg-4">
+        <h2>Novo cliente</h2>
+        <input id="nome" class="form-control" placeholder="nm_cliente">
+        <input id="cpf" class="form-control" placeholder="nr_doc">
+        <input id="email" class="form-control" placeholder="ds_email">
+        <div id="salvar" class="botao botao-vermelho">POST</div>
+      </div>
+
+      <div class="col-lg-8">
+        <h2>Clientes cadastrados</h2>
+        <table class="table">
+          <tbody>
+            <tr><td><b>id</b></td><td><b>nm</b></td><td><b>doc</b></td><td><b>email</b></td><td></td></tr>
+          </tbody>
+          <tbody id="lista"></tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+
+  <div id="erro" class="erro"></div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
