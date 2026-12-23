@@ -11,7 +11,8 @@ Avaliador(a): Matheus de Sousa Medeiros
 | 5 | Título no topo da página | O título é "SISBANK :: MÓDULO CAD_CLI v0.3", um nome técnico que não diz ao funcionário o que a tela faz | 2 (mundo real) | 2 |
 | 6 | Faixa do topo | Aparecem versão, contador de requisições e ambiente, informações que só interessam a quem programa | 8 (minimalista) | 1 |
 | 7 | Botão de salvar e ✕ de remover | Ao navegar com Tab, o foco não chega nem no botão de salvar nem no ✕: quem não usa mouse não alcança essas ações | 7 (eficiência de uso) | 4 |
-| 8 | | | | |
+| 8 | Edição de um cliente (link "alt" na tabela) | Ao clicar para editar o Bruno, os campos se preenchem, mas nada indica que estou editando e não existe como cancelar | 3 (controle e liberdade) | 3 |
+| 9 | Ações da tabela | Os botões se chamam "alt" e "✕", nomes que não explicam o que fazem | 2 (mundo real) | 2 |
 
 ## Lighthouse (Acessibilidade, Desktop)
 
